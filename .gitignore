@@ -1,0 +1,72 @@
+# Laravel/PHP
+/vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+composer.lock
+
+# Laravel specific
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+public/storage
+public/hot
+storage/*.key
+
+# React/JavaScript/Node.js
+/node_modules
+/.pnp
+.pnp.js
+/coverage
+/build
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.development
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs and editors
+/.idea
+/.vscode
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# Build folders
+/dist
+/tmp
+/out-tsc
+
+# Cache folders
+.cache/
+.npm/
+.eslintcache
+.stylelintcache
